@@ -1,0 +1,9 @@
+# Exclude large/derived assets
+/audios/
+/jsons/
+/Videos/
+/whisper/
+
+# Exclude generated artifacts
+/embeddings.joblib
+/output.json

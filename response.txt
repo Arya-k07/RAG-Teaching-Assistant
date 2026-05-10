@@ -1,0 +1,5 @@
+I'd be happy to help you with your RAG course.
+
+So, I understand you're looking for information on "What is RAG" since we just covered a part of it in Video 2, titled "Introduction To Understanding RAG(Retrieval)", and you can find more details about that specific topic starting from timestamp 21 seconds until 25 seconds. 
+
+If you'd like to learn more about how this works or what exactly is being prevented when using RAG, we have a section of Video 2 that goes over those points as well.
